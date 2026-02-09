@@ -49,3 +49,4 @@ prisma/migrations/
 
 # uploads
 public/uploads/
+dev.db
