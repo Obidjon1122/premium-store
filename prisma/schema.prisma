@@ -1,0 +1,116 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Category {
+  id       String    @id @default(uuid())
+  nameUz   String
+  nameRu   String
+  nameEn   String
+  order    Int       @default(0)
+  products Product[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Product {
+  id                     String         @id @default(uuid())
+  nameUz                 String
+  nameRu                 String
+  nameEn                 String
+  descriptionUz          String         @default("")
+  descriptionRu          String         @default("")
+  descriptionEn          String         @default("")
+  price                  Float
+  categoryId             String
+  category               Category       @relation(fields: [categoryId], references: [id])
+  preparationTimePerUnit Int            @default(30) // minutes per unit
+  isActive               Boolean        @default(true)
+  media                  ProductMedia[]
+  orderItems             OrderItem[]
+  createdAt              DateTime       @default(now())
+  updatedAt              DateTime       @updatedAt
+}
+
+model ProductMedia {
+  id        String   @id @default(uuid())
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  url       String
+  type      String   @default("IMAGE") // IMAGE, VIDEO, GIF
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+}
+
+model Customer {
+  id           String   @id @default(uuid())
+  phone        String   @unique
+  name         String
+  orderCount   Int      @default(0)
+  firstOrderAt DateTime @default(now())
+  lastOrderAt  DateTime @default(now())
+  orders       Order[]
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Order {
+  id           String      @id @default(uuid())
+  orderNumber  String      @unique
+  customerId   String
+  customer     Customer    @relation(fields: [customerId], references: [id])
+  customerName String
+  customerPhone String
+  deliveryType String      @default("PICKUP") // PICKUP, DELIVERY, CORPORATE
+  status       String      @default("RECEIVED") // RECEIVED, PROCESSING, READY, DELIVERING, DELIVERED
+  isNewCustomer Boolean    @default(true)
+  deadline     DateTime?
+  totalAmount  Float       @default(0)
+  items        OrderItem[]
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+}
+
+model OrderItem {
+  id        String   @id @default(uuid())
+  orderId   String
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId String
+  product   Product  @relation(fields: [productId], references: [id])
+  quantity  Int
+  price     Float
+  createdAt DateTime @default(now())
+}
+
+model Admin {
+  id           String     @id @default(uuid())
+  username     String     @unique
+  passwordHash String
+  role         String     @default("OPERATOR") // SUPER_ADMIN, OPERATOR, CONTENT_ADMIN
+  auditLogs    AuditLog[]
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+}
+
+model AuditLog {
+  id        String   @id @default(uuid())
+  adminId   String
+  admin     Admin    @relation(fields: [adminId], references: [id])
+  action    String   // CREATE, UPDATE, DELETE
+  entity    String   // Product, Order, Category, Admin, Settings
+  entityId  String?
+  details   String?  // JSON string with change details
+  createdAt DateTime @default(now())
+}
+
+model Settings {
+  id    String @id @default(uuid())
+  key   String @unique
+  value String
+}

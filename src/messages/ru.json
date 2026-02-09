@@ -1,0 +1,98 @@
+{
+  "common": {
+    "appName": "Премиум Магазин",
+    "loading": "Загрузка...",
+    "error": "Произошла ошибка",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "add": "Добавить",
+    "search": "Поиск",
+    "filter": "Фильтр",
+    "all": "Все",
+    "back": "Назад",
+    "next": "Далее",
+    "close": "Закрыть",
+    "confirm": "Подтвердить",
+    "currency": "сум",
+    "yes": "Да",
+    "no": "Нет"
+  },
+  "welcome": {
+    "title": "Премиум Магазин",
+    "subtitle": "Добро пожаловать",
+    "description": "Самые качественные и роскошные изделия ждут вас",
+    "enter": "Войти в магазин",
+    "selectLanguage": "Выберите язык"
+  },
+  "store": {
+    "title": "Продукция",
+    "categories": "Категории",
+    "allProducts": "Все продукты",
+    "noProducts": "Продукты не найдены",
+    "addToCart": "В корзину",
+    "price": "Цена",
+    "prepTime": "Время подготовки",
+    "minutes": "минут",
+    "quantity": "Количество",
+    "details": "Подробнее",
+    "filterByPrice": "По цене",
+    "filterByCategory": "По категории",
+    "sortBy": "Сортировка",
+    "newest": "Новинки",
+    "priceAsc": "Цена: дешевые → дорогие",
+    "priceDesc": "Цена: дорогие → дешевые"
+  },
+  "cart": {
+    "title": "Корзина",
+    "empty": "Корзина пуста",
+    "total": "Итого",
+    "checkout": "Оформить заказ",
+    "remove": "Удалить",
+    "continueShopping": "Продолжить покупки",
+    "itemCount": "{count} товар(ов)"
+  },
+  "checkout": {
+    "title": "Оформление заказа",
+    "name": "Ваше имя",
+    "phone": "Ваш номер телефона",
+    "deliveryType": "Способ доставки",
+    "pickup": "Самовывоз",
+    "delivery": "Доставка",
+    "corporate": "Забрать с предприятия",
+    "orderSummary": "Сводка заказа",
+    "placeOrder": "Оформить заказ",
+    "prepTime": "Срок готовности",
+    "namePlaceholder": "Введите ваше имя",
+    "phonePlaceholder": "+998 90 123 45 67"
+  },
+  "order": {
+    "title": "Статус заказа",
+    "orderNumber": "Номер заказа",
+    "status": "Статус",
+    "received": "Принят",
+    "processing": "В обработке",
+    "ready": "Готов",
+    "delivering": "Доставляется",
+    "delivered": "Доставлен",
+    "deadline": "Срок готовности",
+    "trackOrder": "Отслеживание заказа",
+    "success": "Ваш заказ принят!",
+    "successDescription": "Сохраните номер вашего заказа"
+  },
+  "about": {
+    "title": "О нас",
+    "contact": "Контакты",
+    "phone": "Телефон",
+    "telegram": "Телеграм",
+    "address": "Адрес"
+  },
+  "nav": {
+    "home": "Главная",
+    "store": "Магазин",
+    "cart": "Корзина",
+    "about": "О нас",
+    "orders": "Заказы"
+  }
+}

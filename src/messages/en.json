@@ -1,0 +1,98 @@
+{
+  "common": {
+    "appName": "Premium Store",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "confirm": "Confirm",
+    "currency": "UZS",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "welcome": {
+    "title": "Premium Store",
+    "subtitle": "Welcome",
+    "description": "The finest and most luxurious products await you",
+    "enter": "Enter Store",
+    "selectLanguage": "Select Language"
+  },
+  "store": {
+    "title": "Products",
+    "categories": "Categories",
+    "allProducts": "All Products",
+    "noProducts": "No products found",
+    "addToCart": "Add to Cart",
+    "price": "Price",
+    "prepTime": "Preparation Time",
+    "minutes": "minutes",
+    "quantity": "Quantity",
+    "details": "Details",
+    "filterByPrice": "By Price",
+    "filterByCategory": "By Category",
+    "sortBy": "Sort By",
+    "newest": "Newest",
+    "priceAsc": "Price: Low → High",
+    "priceDesc": "Price: High → Low"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "continueShopping": "Continue Shopping",
+    "itemCount": "{count} item(s)"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "name": "Your Name",
+    "phone": "Your Phone Number",
+    "deliveryType": "Delivery Method",
+    "pickup": "Self Pickup",
+    "delivery": "Delivery",
+    "corporate": "Corporate Pickup",
+    "orderSummary": "Order Summary",
+    "placeOrder": "Place Order",
+    "prepTime": "Estimated Ready Time",
+    "namePlaceholder": "Enter your full name",
+    "phonePlaceholder": "+998 90 123 45 67"
+  },
+  "order": {
+    "title": "Order Status",
+    "orderNumber": "Order Number",
+    "status": "Status",
+    "received": "Received",
+    "processing": "Processing",
+    "ready": "Ready",
+    "delivering": "Delivering",
+    "delivered": "Delivered",
+    "deadline": "Estimated Ready Time",
+    "trackOrder": "Track Order",
+    "success": "Your order has been placed!",
+    "successDescription": "Please save your order number"
+  },
+  "about": {
+    "title": "About Us",
+    "contact": "Contact",
+    "phone": "Phone",
+    "telegram": "Telegram",
+    "address": "Address"
+  },
+  "nav": {
+    "home": "Home",
+    "store": "Store",
+    "cart": "Cart",
+    "about": "About",
+    "orders": "Orders"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "common": {
+    "appName": "Premium Do'kon",
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik yuz berdi",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "O'chirish",
+    "edit": "Tahrirlash",
+    "add": "Qo'shish",
+    "search": "Qidirish",
+    "filter": "Filtr",
+    "all": "Barchasi",
+    "back": "Orqaga",
+    "next": "Keyingisi",
+    "close": "Yopish",
+    "confirm": "Tasdiqlash",
+    "currency": "so'm",
+    "yes": "Ha",
+    "no": "Yo'q"
+  },
+  "welcome": {
+    "title": "Premium Do'konga",
+    "subtitle": "Xush kelibsiz",
+    "description": "Eng sifatli va hashamatli mahsulotlar sizni kutmoqda",
+    "enter": "Do'konga kirish",
+    "selectLanguage": "Tilni tanlang"
+  },
+  "store": {
+    "title": "Mahsulotlar",
+    "categories": "Kategoriyalar",
+    "allProducts": "Barcha mahsulotlar",
+    "noProducts": "Mahsulotlar topilmadi",
+    "addToCart": "Savatga qo'shish",
+    "price": "Narxi",
+    "prepTime": "Tayyorlanish vaqti",
+    "minutes": "daqiqa",
+    "quantity": "Miqdori",
+    "details": "Batafsil",
+    "filterByPrice": "Narx bo'yicha",
+    "filterByCategory": "Kategoriya bo'yicha",
+    "sortBy": "Saralash",
+    "newest": "Eng yangi",
+    "priceAsc": "Narx: arzon → qimmat",
+    "priceDesc": "Narx: qimmat → arzon"
+  },
+  "cart": {
+    "title": "Savat",
+    "empty": "Savat bo'sh",
+    "total": "Jami",
+    "checkout": "Buyurtma berish",
+    "remove": "O'chirish",
+    "continueShopping": "Xarid davom ettirish",
+    "itemCount": "{count} ta mahsulot"
+  },
+  "checkout": {
+    "title": "Buyurtma berish",
+    "name": "Ismingiz",
+    "phone": "Telefon raqamingiz",
+    "deliveryType": "Yetkazib berish turi",
+    "pickup": "O'zim olib ketaman",
+    "delivery": "Dastavka",
+    "corporate": "Korxonadan olib ketish",
+    "orderSummary": "Buyurtma xulosasi",
+    "placeOrder": "Buyurtma berish",
+    "prepTime": "Tayyor bo'lish muddati",
+    "namePlaceholder": "Ism familiyangizni kiriting",
+    "phonePlaceholder": "+998 90 123 45 67"
+  },
+  "order": {
+    "title": "Buyurtma holati",
+    "orderNumber": "Buyurtma raqami",
+    "status": "Holati",
+    "received": "Qabul qilindi",
+    "processing": "Ishlab chiqilmoqda",
+    "ready": "Tayyor",
+    "delivering": "Yetkazilmoqda",
+    "delivered": "Topshirildi",
+    "deadline": "Tayyor bo'lish muddati",
+    "trackOrder": "Buyurtmani kuzatish",
+    "success": "Buyurtmangiz qabul qilindi!",
+    "successDescription": "Buyurtma raqamingizni saqlab qo'ying"
+  },
+  "about": {
+    "title": "Biz haqimizda",
+    "contact": "Bog'lanish",
+    "phone": "Telefon",
+    "telegram": "Telegram",
+    "address": "Manzil"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "store": "Do'kon",
+    "cart": "Savat",
+    "about": "Biz haqimizda",
+    "orders": "Buyurtmalar"
+  }
+}
